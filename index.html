@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>feef - Kerala's Hyperlocal Job Platform</title>
+    <meta name="description" content="feef is a hyperlocal job platform for Kerala's informal job market connecting local businesses with local workers.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Mouse Glow Cursor -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Floating Background Orbs -->
+    <div class="orb orb-1" id="orb-1"></div>
+    <div class="orb orb-2" id="orb-2"></div>
+    <div class="orb orb-3" id="orb-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="feef logo bg removed.png" alt="feef logo">
+            </a>
+            <div class="nav-links">
+                <a href="#about">About Us</a>
+                <a href="#features">Features</a>
+                <a href="#contact">Contact Us</a>
+            </div>
+            <button class="menu-toggle" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#about" class="mobile-link">About Us</a>
+            <a href="#features" class="mobile-link">Features</a>
+            <a href="#contact" class="mobile-link">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Local Jobs.<br><span class="accent-text">Local People.</span></h1>
+            <p>Kerala's first platform dedicated to the informal and blue-collar workforce. Connecting local shops and businesses with the right workers effortlessly.</p>
+            <div class="hero-buttons">
+                <a href="#features" class="btn btn-primary">Learn More</a>
+                <a href="#contact" class="btn btn-secondary">Contact Us</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-image-placeholder">
+                <img src="liquid gold.jpg" alt="Liquid Gold" class="hero-img">
+            </div>
+        </div>
+    </header>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>About <span class="accent-text">feef</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-content">
+                <p class="lead-text">In Kerala, millions of informal and blue-collar workers need local jobs. Thousands of small local businesses need to hire these people. We are bridging that gap.</p>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <i data-lucide="map-pin" class="about-icon"></i>
+                        <h3>Hyperlocal</h3>
+                        <p>We focus on your specific area, down to the panchayat and ward level.</p>
+                    </div>
+                    <div class="about-card">
+                        <i data-lucide="smartphone" class="about-icon"></i>
+                        <h3>Ultra Simple</h3>
+                        <p>Designed for first-time smartphone users. No heavy forms, just a 30-second onboarding.</p>
+                    </div>
+                    <div class="about-card">
+                        <i data-lucide="message-circle" class="about-icon"></i>
+                        <h3>WhatsApp First</h3>
+                        <p>Job providers can post jobs directly through a WhatsApp bot. No app needed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="features-split">
+                <div class="feature-box">
+                    <h3>For Job Seekers (Workers)</h3>
+                    <ul class="feature-list">
+                        <li><i data-lucide="check-circle-2"></i> Browse jobs without logging in</li>
+                        <li><i data-lucide="check-circle-2"></i> Filter by area and job category</li>
+                        <li><i data-lucide="check-circle-2"></i> Express interest with a single tap</li>
+                        <li><i data-lucide="check-circle-2"></i> Share jobs via WhatsApp</li>
+                    </ul>
+                </div>
+                <div class="feature-box dark-box">
+                    <h3>For Employers (Shop Owners)</h3>
+                    <ul class="feature-list">
+                        <li><i data-lucide="check-circle-2"></i> Post jobs via WhatsApp bot (No app needed)</li>
+                        <li><i data-lucide="check-circle-2"></i> Auto-expire listings after 15-30 days</li>
+                        <li><i data-lucide="check-circle-2"></i> Direct connection via Phone or WhatsApp</li>
+                        <li><i data-lucide="check-circle-2"></i> Verified local worker pool</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <div class="divider"></div>
+                <p>Want to know more or partner with us? Drop us a message.</p>
+            </div>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email or Phone</label>
+                        <input type="text" id="email" required placeholder="Your Email or Phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required placeholder="How can we help?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="feef logo.png" alt="feef logo">
+                <span>feef</span>
+            </div>
+            <p>&copy; 2026 feef. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i data-lucide="facebook"></i></a>
+                <a href="#"><i data-lucide="instagram"></i></a>
+                <a href="#"><i data-lucide="twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
